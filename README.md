@@ -19,6 +19,6 @@ My personal portfolio website
   <p>Project 1 -Thumbnail design er</p>
 
   <h2>Contact</h2>
-  <p>Email: AdItya</p>
+  <p>Email: Aditya</p>
 </body>
 </html>
