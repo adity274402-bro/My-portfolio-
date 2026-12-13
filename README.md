@@ -9,16 +9,16 @@ My personal portfolio website
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hi, I'm Your Name</h1>
-  <p>Web Developer</p>
+  <h1>Hi, I'm Aditya Gupta</h1>
+  <p>thumbnail designer</p>
 
   <h2>About</h2>
-  <p>Write 2-3 lines about yourself.</p>
+  <p>I'm Aditya Gupta and I am student .</p>
 
   <h2>Projects</h2>
-  <p>Project 1 - short description</p>
+  <p>Project 1 -Thumbnail design er</p>
 
   <h2>Contact</h2>
-  <p>Email: you@example.com</p>
+  <p>Email: AdItya</p>
 </body>
 </html>
